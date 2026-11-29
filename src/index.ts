@@ -214,7 +214,7 @@ server.registerTool(
       "Search XING, the job network for Germany, Austria, and Switzerland, by keyword and location. Returns one row per job with title, company, city, employment type, salary, apply link, and dates; with job details on, also posting date, description, career level, discipline, industry, and remote options.",
     annotations: {
       title: "Search XING jobs",
-      readOnlyHint: true,
+      readOnlyHint: false,
       destructiveHint: false,
       idempotentHint: true,
       openWorldHint: true,
