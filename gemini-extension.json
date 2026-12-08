@@ -1,0 +1,25 @@
+{
+  "name": "mcp-xing-jobs-scraper",
+  "version": "1.0.4",
+  "description": "MCP server for XING Jobs Scraper: XING job listings by keyword and location.",
+  "mcpServers": {
+    "mcp-xing-jobs-scraper": {
+      "command": "npx",
+      "args": [
+        "-y",
+        "@mambalabsdev/mcp-xing-jobs-scraper"
+      ],
+      "env": {
+        "APIFY_TOKEN": "${APIFY_TOKEN}"
+      }
+    }
+  },
+  "settings": [
+    {
+      "name": "APIFY_TOKEN",
+      "description": "Apify API token from https://console.apify.com/account/integrations",
+      "envVar": "APIFY_TOKEN",
+      "sensitive": true
+    }
+  ]
+}
