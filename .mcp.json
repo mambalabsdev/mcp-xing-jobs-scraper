@@ -4,7 +4,7 @@
       "command": "npx",
       "args": [
         "-y",
-        "@mambalabsdev/mcp-xing-jobs-scraper"
+        "@mambalabsdev/mcp-xing-jobs-scraper@1.0.4"
       ],
       "env": {
         "APIFY_TOKEN": "your-apify-token"

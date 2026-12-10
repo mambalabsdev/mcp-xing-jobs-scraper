@@ -1,0 +1,51 @@
+{
+  "name": "mamba-xing-jobs-scraper",
+  "displayName": "XING Jobs Scraper",
+  "version": "1.0.4",
+  "description": "MCP server for XING Jobs Scraper: XING job listings by keyword and location.",
+  "author": {
+    "name": "Mamba Labs",
+    "email": "labs@mambamindsetgrowth.com",
+    "url": "https://mambabuilt.com"
+  },
+  "homepage": "https://mambabuilt.com/servers/xing-jobs-scraper",
+  "repository": "https://github.com/mambalabsdev/mcp-xing-jobs-scraper",
+  "license": "MIT",
+  "keywords": [
+    "mcp",
+    "model-context-protocol",
+    "xing",
+    "jobs",
+    "job-listings",
+    "dach",
+    "germany",
+    "hiring",
+    "scraper",
+    "apify",
+    "mcp"
+  ],
+  "icon": "./logo.png",
+  "documentationUrl": "https://mambabuilt.com/servers/xing-jobs-scraper",
+  "supportUrl": "https://github.com/mambalabsdev/mcp-xing-jobs-scraper/issues",
+  "userConfig": {
+    "apify_token": {
+      "type": "string",
+      "title": "Apify API token",
+      "description": "Apify API token from https://console.apify.com/account/integrations",
+      "sensitive": true,
+      "required": true
+    }
+  },
+  "mcpServers": {
+    "mamba-xing-jobs-scraper": {
+      "command": "npx",
+      "args": [
+        "-y",
+        "@mambalabsdev/mcp-xing-jobs-scraper@1.0.4"
+      ],
+      "env": {
+        "APIFY_TOKEN": "${user_config.apify_token}"
+      }
+    }
+  }
+}
