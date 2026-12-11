@@ -4,6 +4,8 @@
 
 An MCP server for the Mamba Labs XING Jobs Scraper actor on Apify. XING jobs as rows.
 
+![XING Jobs Scraper output sample](docs/screenshots/xing-jobs-scraper.png)
+
 ## What's Inside
 
 - [What it does](#what-it-does)
