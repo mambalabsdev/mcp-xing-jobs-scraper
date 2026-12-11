@@ -85,6 +85,7 @@ Every buyer facing input of the actor. Omitted inputs take the actor's own defau
 | `max_jobs_per_search` | number | no | Jobs to read for each keyword and location, or each search URL. XING lists 20 per page and counts up to 1,000 per search. Default 20, maximum 1000. |
 | `include_details` | boolean | no | yes reads each job page and adds posting date, description, postal code, career level, discipline, industry, and remote options, charged as a job detail row instead of a job row. Default no. |
 | `dedupe` | boolean | no | yes (default) returns each job once per run, so a job found by two searches is charged once. no returns it again on each search, charged each time. |
+| `track_new_jobs` | boolean | no | For scheduled runs: each job row gets `is_new_job` and `first_seen_at` against earlier tracked runs. Default false. |
 | `max_charge_usd` | number | no | Optional. The run stops before a charge that would pass this amount. Summary rows are always returned. |
 
 ## Pricing

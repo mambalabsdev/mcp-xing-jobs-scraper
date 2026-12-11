@@ -227,6 +227,7 @@ server.registerTool(
       include_details: z.boolean().optional().describe("yes reads each job page and adds posting date, description, postal code, career level, discipline, industry, and remote options, charged as a job detail row instead of a job row. Default no."),
       dedupe: z.boolean().optional().describe("yes (default) returns each job once per run, so a job found by two searches is charged once. no returns it again on each search, charged each time."),
       max_charge_usd: z.number().optional().describe("Optional. The run stops before a charge that would pass this amount. Summary rows are always returned."),
+      track_new_jobs: z.boolean().optional().describe("For scheduled runs: each job row gets is_new_job and first_seen_at against earlier tracked runs. The first tracked run marks every job new. Default false."),
     },
   },
   async (args) => runActor("GLceikOabe2bk8cRR", "XING Jobs Scraper", asActorInput(args as Record<string, unknown>)),
